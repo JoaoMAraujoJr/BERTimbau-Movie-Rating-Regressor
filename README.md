@@ -4,6 +4,12 @@
 
 Projeto final da disciplina de **Aprendizado Profundo (2026.2)**.
 
+#### Membros do grupo:
+Arthur Ferreira
+Ian Silva
+João Maria
+Olive Oliveira
+
 ## Problema
 Dado o texto de uma resenha de filme em português brasileiro, prever a **nota numérica contínua de 1 a 5 estrelas** por meio de modelos de regressão baseados em Deep Learning e Processamento de Linguagem Natural (PLN).
 
