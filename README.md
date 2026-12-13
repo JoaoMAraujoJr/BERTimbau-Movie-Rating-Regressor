@@ -4,6 +4,8 @@
 
 Projeto final da disciplina de **Aprendizado Profundo (2026.2)**.
 
+[Apresentação](https://canva.link/yl5m91gz3lo63v0)
+
 #### Membros do grupo:
 - Arthur Ferreira
 - Ian Silva
