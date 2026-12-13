@@ -10,10 +10,9 @@ import torch.nn as nn
 from transformers import AutoConfig, AutoModel, AutoTokenizer
 
 WEIGHTS_CANDIDATES = [
+    "regressor/regressor.pt",
     "saved_model/regressor.pt",
-    "Drive/PROJETO FINAL/pesos/regressor.pt",
     "/content/models/bertimbau_regressor/regressor.pt",
-    "/content/drive/MyDrive/PROJETO FINAL/pesos/regressor.pt",
 ]
 
 EXEMPLOS = [
